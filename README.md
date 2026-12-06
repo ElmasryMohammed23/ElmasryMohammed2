@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:38bdf8&height=200&section=header&text=Elmasry%20Mohammed&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20React%20Native%20Developer&descSize=18&descAlignY=58" alt="Elmasry Mohammed - Frontend & React Native Developer" width="100%" />
+<img src="WhatsApp Image 2026-06-12 at 7.11.30 PMtype=waving&color=0:0d1117,100:38bdf8&height=200&section=header&text=Elmasry%20Mohammed&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20React%20Native%20Developer&descSize=18&descAlignY=58" alt="Elmasry Mohammed - Frontend & React Native Developer" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Experience-3%2B%20years-38bdf8?style=flat-square&labelColor=0d1117" alt="3+ years of experience" />
