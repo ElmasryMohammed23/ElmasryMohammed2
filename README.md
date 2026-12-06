@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="WhatsApp Image 2026-06-12 at 7.11.30 PM"  width="100%" />
+<img src="WhatsApp Image 2026-06-12 at 7.11.30 PM"  width="20%" />
 
 <p>
   <img src="https://img.shields.io/badge/Experience-3%2B%20years-38bdf8?style=flat-square&labelColor=0d1117" alt="3+ years of experience" />
